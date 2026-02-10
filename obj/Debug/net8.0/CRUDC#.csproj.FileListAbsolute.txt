@@ -1,0 +1,14 @@
+C:\Users\450174624\Documents\CRUDC#\bin\Debug\net8.0\CRUDC#.exe
+C:\Users\450174624\Documents\CRUDC#\bin\Debug\net8.0\CRUDC#.deps.json
+C:\Users\450174624\Documents\CRUDC#\bin\Debug\net8.0\CRUDC#.runtimeconfig.json
+C:\Users\450174624\Documents\CRUDC#\bin\Debug\net8.0\CRUDC#.dll
+C:\Users\450174624\Documents\CRUDC#\bin\Debug\net8.0\CRUDC#.pdb
+C:\Users\450174624\Documents\CRUDC#\obj\Debug\net8.0\CRUDC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\450174624\Documents\CRUDC#\obj\Debug\net8.0\CRUDC#.AssemblyInfoInputs.cache
+C:\Users\450174624\Documents\CRUDC#\obj\Debug\net8.0\CRUDC#.AssemblyInfo.cs
+C:\Users\450174624\Documents\CRUDC#\obj\Debug\net8.0\CRUDC#.csproj.CoreCompileInputs.cache
+C:\Users\450174624\Documents\CRUDC#\obj\Debug\net8.0\CRUDC#.dll
+C:\Users\450174624\Documents\CRUDC#\obj\Debug\net8.0\refint\CRUDC#.dll
+C:\Users\450174624\Documents\CRUDC#\obj\Debug\net8.0\CRUDC#.pdb
+C:\Users\450174624\Documents\CRUDC#\obj\Debug\net8.0\CRUDC#.genruntimeconfig.cache
+C:\Users\450174624\Documents\CRUDC#\obj\Debug\net8.0\ref\CRUDC#.dll
